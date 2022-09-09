@@ -28,20 +28,20 @@ Testen heb ik niet alleen na het integreren gedaan maar ook tussendoor. Af en to
 Visuele hiërarchie
  uitleg over kleur, witruimte, positie en grootte per schets
 kleur gevoel toegepast.
-![WhatsApp Image 2022-09-09 at 1 08 40 PM](https://user-images.githubusercontent.com/112861166/189344810-e6356d59-15fb-42af-b8ae-652932e302c7.jpeg)
-![WhatsApp Image 2022-09-09 at 1 08 41 PM (1)](https://user-images.githubusercontent.com/112861166/189344814-b388f758-481e-4457-b9d3-22cf9a3d4bde.jpeg)
-![WhatsApp Image 2022-09-09 at 1 08 41 PM](https://user-images.githubusercontent.com/112861166/189344816-11826f62-3078-495d-88f8-aaba36e2fd84.jpeg)
-![WhatsApp Image 2022-09-09 at 1 08 42 PM (1)](https://user-images.githubusercontent.com/112861166/189344817-c9064a26-c047-42cd-b8cf-96dc51fd47b8.jpeg)
-![WhatsApp Image 2022-09-09 at 1 08 42 PM](https://user-images.githubusercontent.com/112861166/189344818-27a190ee-d00f-459b-a10a-ce9414c8a763.jpeg)
-![WhatsApp Image 2022-09-09 at 1 08 43 PM (1)](https://user-images.githubusercontent.com/112861166/189344820-293286b1-b625-4be6-aea6-5d2f38c4d607.jpeg)
-![WhatsApp Image 2022-09-09 at 1 08 43 PM](https://user-images.githubusercontent.com/112861166/189344823-b322d5f9-7815-4a47-84fa-aaca12b86e4a.jpeg)
-![WhatsApp Image 2022-09-09 at 1 08 44 PM (1)](https://user-images.githubusercontent.com/112861166/189344825-72dcd012-5eec-47bb-9ce9-a3cd51c6015a.jpeg)
-![WhatsApp Image 2022-09-09 at 1 08 44 PM](https://user-images.githubusercontent.com/112861166/189344828-df20d0d7-ea15-43a2-b5e5-176bd9829a39.jpeg)
-![WhatsApp Image 2022-09-09 at 1 08 45 PM (1)](https://user-images.githubusercontent.com/112861166/189344829-5a56f8f7-b48a-4bed-91b1-7ab1108a4e6a.jpeg)
-![WhatsApp Image 2022-09-09 at 1 08 45 PM](https://user-images.githubusercontent.com/112861166/189344830-2a74196a-1ddb-4ca3-b2f4-9d31cb8d2d5f.jpeg)
-![WhatsApp Image 2022-09-09 at 1 08 46 PM](https://user-images.githubusercontent.com/112861166/189344831-9da25355-56f0-48f7-927e-28df2d0a62a5.jpeg)
-![WhatsApp Image 2022-09-09 at 1 08 39 PM](https://user-images.githubusercontent.com/112861166/189344835-a31b7947-9abb-4a8d-a7b7-937b609769c5.jpeg)
-![WhatsApp Image 2022-09-09 at 1 08 40 PM (1)](https://user-images.githubusercontent.com/112861166/189344837-3fc3cce3-b70e-4ea3-9039-28c4da551fa5.jpeg)
+![WhatsApp Image 2022-09-09 at 1 08 42 PM (1)](https://user-images.githubusercontent.com/112861166/189345390-e42e6611-1d56-4e64-90b1-c2bfb23b69f9.jpeg)
+![WhatsApp Image 2022-09-09 at 1 08 42 PM](https://user-images.githubusercontent.com/112861166/189345392-3ddbc966-c1a4-41df-a57a-41aa00bb7446.jpeg)
+![WhatsApp Image 2022-09-09 at 1 08 43 PM (1)](https://user-images.githubusercontent.com/112861166/189345394-b7dc4462-0a39-465c-887a-28ad46c8497a.jpeg)
+![WhatsApp Image 2022-09-09 at 1 08 43 PM](https://user-images.githubusercontent.com/112861166/189345396-e5a4b7f2-6d74-4986-94e9-e5175db84306.jpeg)
+![WhatsApp Image 2022-09-09 at 1 08 44 PM (1)](https://user-images.githubusercontent.com/112861166/189345397-12b590d5-4ae2-4061-9c80-89c500fe7e43.jpeg)
+![WhatsApp Image 2022-09-09 at 1 08 44 PM](https://user-images.githubusercontent.com/112861166/189345400-8b2d5eb1-9919-4802-bdc9-09b526697dfb.jpeg)
+![WhatsApp Image 2022-09-09 at 1 08 45 PM (1)](https://user-images.githubusercontent.com/112861166/189345401-30cec67c-3677-44c5-8d8b-2340f52eb9f7.jpeg)
+![WhatsApp Image 2022-09-09 at 1 08 45 PM](https://user-images.githubusercontent.com/112861166/189345403-e0514e88-d2e7-4a30-9e8a-d14bea019cb1.jpeg)
+![WhatsApp Image 2022-09-09 at 1 08 46 PM](https://user-images.githubusercontent.com/112861166/189345405-5f3c7f53-5aa5-4339-aa34-155c103bed6d.jpeg)
+![WhatsApp Image 2022-09-09 at 1 08 39 PM](https://user-images.githubusercontent.com/112861166/189345408-e58f8447-419b-4227-a61c-00690f54e0d0.jpeg)
+![WhatsApp Image 2022-09-09 at 1 08 40 PM (1)](https://user-images.githubusercontent.com/112861166/189345409-503707ec-0551-4299-be6c-44aba7d5f938.jpeg)
+![WhatsApp Image 2022-09-09 at 1 08 40 PM](https://user-images.githubusercontent.com/112861166/189345411-5d42dd36-c9e4-4991-a8e7-38cfadca2ede.jpeg)
+![WhatsApp Image 2022-09-09 at 1 08 41 PM (1)](https://user-images.githubusercontent.com/112861166/189345412-eeab7c73-835c-4aa9-bf38-cd7c7d25996a.jpeg)
+![WhatsApp Image 2022-09-09 at 1 08 41 PM](https://user-images.githubusercontent.com/112861166/189345414-27b9016b-8102-4407-89c6-aa4d4e4f9356.jpeg)
 
 
 
