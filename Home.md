@@ -29,10 +29,11 @@ Testen heb ik niet alleen na het integreren gedaan maar ook tussendoor. Af en to
  uitleg over kleur, witruimte, positie en grootte per schets
 kleur gevoel toegepast.
 In mijn ontwerp heb ik onderstaande kleuren gebruikt. Ik heb gekozen voor zachte pastel kleuren voor de homepagina omdat het een vriendelijke uitstraling geeft. Daarnaast heb ik gekeken naar welke kleuren welke emoties oproepen. Blauw is een vreedzame kleur en komt zakelijk over, ik heb twee verschillende kleuren blauw gekozen. Een zachte blauw voor de achtergrond zodat dit niet te afleidend is, en een diepere blauw voor de pop ups om het idee van een tekstbericht te recreëren. Mijn naam zelf is in het groen omdat het ontspanning en vertrouwen op kan roepen, dit zijn aspecten die ik ook graag over wil brengen naar de gebruiker. Ik heb de achtergrond van mijn website veranderd in de foto van mijn tafel zodat het lijkt alsof je naar je telefoon kijkt die op tafel ligt.
-##Schetsen
+## Schetsen
 
-Bij deze schets heb ik...
+Bij deze schets heb ik:
 ![WhatsApp Image 2022-09-09 at 1 08 39 PM](https://user-images.githubusercontent.com/112861166/189345714-cdadb935-c9eb-4a84-b82e-e81cfe8573cc.jpeg)
+Bij onderstaande schets:
 ![WhatsApp Image 2022-09-09 at 1 08 40 PM (1)](https://user-images.githubusercontent.com/112861166/189345717-9604f14b-a64e-4700-875a-6606d1c3acd6.jpeg)
 ![WhatsApp Image 2022-09-09 at 1 08 40 PM](https://user-images.githubusercontent.com/112861166/189345720-81b0b125-e0df-4814-a0ca-064de144cbc1.jpeg)
 ![WhatsApp Image 2022-09-09 at 1 08 41 PM (1)](https://user-images.githubusercontent.com/112861166/189345721-fcc781d8-0f1b-4476-be2d-ae2184629f2b.jpeg)
