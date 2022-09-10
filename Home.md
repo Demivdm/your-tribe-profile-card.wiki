@@ -87,15 +87,28 @@ Centraal staan de fotogalerij en informatie over mezelf. Bij deze schets heb ik 
 
 ***
 Schets 9 (onder) ->
+Bij deze schets wordt de gebruiker sneller nieuwsgierig naar de naam, omdat de positie van de woorden met een groter lettertype op verschillende plekken staan. In het midden van de schets staat een longboard wat op klik gaat rijden naar een volgende slide met informatie. Het beweegt zodat de gebruiker bezig wordt gehouden terwijl het longboard naar de volgende slide rijdt. 
 
 4![WhatsApp Image 2022-09-09 at 1 08 44 PM (1)](https://user-images.githubusercontent.com/112861166/189345733-a6a8cf71-13de-4ff9-8d62-ae6db54b3a87.jpeg)
 
-Schets 9 (onder) ->
+Schets 10 (onder) ->
+De foto en naam staan in een smalle strook in het midden, zodat dat het eerste is waar je naar kijkt. Aan de zijkant staan knoppen met mee informatie, ook staat er een tekst blok met gekleurde code om de gebruiker te motiveren om het kleine stukje code ook te lezen.
+
 5![WhatsApp Image 2022-09-09 at 1 08 44 PM](https://user-images.githubusercontent.com/112861166/189345734-a03770c2-3711-4a72-a394-abe3f94e91ff.jpeg)
+
+Schets 11 (onder) ->
+Dit is een ander idee met bubbels. Waarbij de format meer op een telefoon lijkt en je in het midden een foto met naam ziet. Op deze pagina zou ik de kleuren wit en blauw gebruiken om het rustig en overzichtelijk te houden.
 
 6![WhatsApp Image 2022-09-09 at 1 08 45 PM (1)](https://user-images.githubusercontent.com/112861166/189345735-73565e03-a3f5-46fe-b02c-f00e4a6f6f96.jpeg)
 
+Schets 12 (onder) ->
+Door de groottes van de blokken wordt de gebruiker sneller aangestuurd om in het middel te kijken en daarna eromheen. Hier wordt het effect van een blokkendoos nagebootst. Door te klikken verdwijnen de andere blokken zodat de gebruiker zich kan focussen op 1 blok om die door te lezen.
+
 7![WhatsApp Image 2022-09-09 at 1 08 45 PM](https://user-images.githubusercontent.com/112861166/189345736-0e5deaca-8b3b-41d2-86ee-e1e899bbc7a7.jpeg)
+
+Schets 13 (onder) ->
+
+Bij onderstaande schetsen is er weinig gebruik gemaakt van witruimtes. De naam staat centraal en de vakken zelf zouden tegenovergestelde kleuren hebben, zodat het toch nog aantrekkelijk is om op de andere knoppen te klikken.
 
 8![WhatsApp Image 2022-09-09 at 1 08 46 PM](https://user-images.githubusercontent.com/112861166/189345737-9b4dc092-7cb6-4f59-8f82-a1559be2a46e.jpeg)
 
