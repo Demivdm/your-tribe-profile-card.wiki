@@ -24,7 +24,7 @@ Mijn oorspronkelijke idee was dat ik alles in een tabel zou zetten en het tabel 
 Tijdens het integreren van mijn visitekaartje heb ik de website geüpload via Github. Het heeft even geduurd voordat ik alles kon vinden in Github, er staat namelijk veel informatie. Maar inmiddels weet ik hoe ik mijn website kan uploaden.
 5 testen:
 Testen heb ik niet alleen na het integreren gedaan maar ook tussendoor. Af en toe heb ik mijn klasgenoten gevraagd om feedback over het uiterlijk van mijn visitekaartje. Daarnaast heb ik ook de functies laten testen. Het kaartje is helaas nog niet responsive en verspringt wanneer het scherm groter en kleiner wordt.
-# CSS BASICS - CSS SELECTORS
+##  CSS BASICS - CSS SELECTORS
 
 
 
@@ -34,28 +34,71 @@ kleur gevoel toegepast.
 In mijn ontwerp heb ik onderstaande kleuren gebruikt. Ik heb gekozen voor zachte pastel kleuren voor de homepagina omdat het een vriendelijke uitstraling geeft. Daarnaast heb ik gekeken naar welke kleuren welke emoties oproepen. Blauw is een vreedzame kleur en komt zakelijk over, ik heb twee verschillende kleuren blauw gekozen. Een zachte blauw voor de achtergrond zodat dit niet te afleidend is, en een diepere blauw voor de pop ups om het idee van een tekstbericht te recreëren. Mijn naam zelf is in het groen omdat het ontspanning en vertrouwen op kan roepen, dit zijn aspecten die ik ook graag over wil brengen naar de gebruiker. Ik heb de achtergrond van mijn website veranderd in de foto van mijn tafel zodat het lijkt alsof je naar je telefoon kijkt die op tafel ligt.
 ## Schetsen
 
-Schets 2 (rechts)->
-Dit was een van mijn eerste schetsen waarbij de visuele hiërarchie nog niet is toegepast. Het idee is dat ik een tabel ging maken waar ik in de vakken de afbeeldingen kon invullen.
-![WhatsApp Image 2022-09-09 at 1 08 39 PM](https://user-images.githubusercontent.com/112861166/189345714-cdadb935-c9eb-4a84-b82e-e81cfe8573cc.jpeg)
-Schets 1 (rechts)->
-![WhatsApp Image 2022-09-09 at 1 08 40 PM (1)](https://user-images.githubusercontent.com/112861166/189345717-9604f14b-a64e-4700-875a-6606d1c3acd6.jpeg)
-Schets 1 (rechts)->
-![WhatsApp Image 2022-09-09 at 1 08 40 PM](https://user-images.githubusercontent.com/112861166/189345720-81b0b125-e0df-4814-a0ca-064de144cbc1.jpeg)
-Schets 1 (rechts)->
-![WhatsApp Image 2022-09-09 at 1 08 41 PM (1)](https://user-images.githubusercontent.com/112861166/189345721-fcc781d8-0f1b-4476-be2d-ae2184629f2b.jpeg)
+Definitiefe schets (onder) ->
 
 
 ***
 
-10![WhatsApp Image 2022-09-09 at 1 08 41 PM](https://user-images.githubusercontent.com/112861166/189345722-2f4abec0-5a32-4b0f-bdcb-6bdd5e333b7e.jpeg)
-9![WhatsApp Image 2022-09-09 at 1 08 42 PM (1)](https://user-images.githubusercontent.com/112861166/189345726-bc8725db-1411-44ec-8dab-7d54430c7894.jpeg)
-1![WhatsApp Image 2022-09-09 at 1 08 42 PM](https://user-images.githubusercontent.com/112861166/189345727-3ca82150-e573-4f29-b60c-326a276f019a.jpeg)
-2![WhatsApp Image 2022-09-09 at 1 08 43 PM (1)](https://user-images.githubusercontent.com/112861166/189345729-63baafee-7df8-498a-839a-c22f3a6deeb1.jpeg)
+Schets 1 (onder)->
+Dit was een van mijn eerste schetsen waarbij de visuele hiërarchie nog niet is toegepast. Het idee is dat ik een tabel ging maken waar ik in de vakken de afbeeldingen kon invullen.
+
+![WhatsApp Image 2022-09-09 at 1 08 39 PM](https://user-images.githubusercontent.com/112861166/189345714-cdadb935-c9eb-4a84-b82e-e81cfe8573cc.jpeg)
+
+
+
+Schets 2 (onder)->
+Hier zie je de schets van wat er gebeurt als je op een van de knoppen klikt. De naam schuift hierbij naar onder zodat je deze nog steeds kan zien staan.
+ 
+![WhatsApp Image 2022-09-09 at 1 08 40 PM (1)](https://user-images.githubusercontent.com/112861166/189345717-9604f14b-a64e-4700-875a-6606d1c3acd6.jpeg)
+
+
+Schets 3 (onder)->
+Pijl is hierbij naar het midden gezet en hier heb ik meer detail aan de schets gegeven. Ik heb de naam weggehaald naar boven geplaatst omdat volgens de visuele hiërarchie mensen van boven naar beneden lezen. Mijn naam wordt dus eerder gezien als het in een duidelijk lettertype boven aan de pagina zet.
+
+![WhatsApp Image 2022-09-09 at 1 08 40 PM](https://user-images.githubusercontent.com/112861166/189345720-81b0b125-e0df-4814-a0ca-064de144cbc1.jpeg)
+
+Schets 4 (onder)->
+Bij de website met de bubbels heb ik visuele hiërarchie toegepast doordat je sneller geleid wordt om naar een specifieke plek te kijken. Hierdoor kan ik nog beter bepalen naar welk deel van de website de gebruiker als eerst kijkt.
+
+![WhatsApp Image 2022-09-09 at 1 08 41 PM (1)](https://user-images.githubusercontent.com/112861166/189345721-fcc781d8-0f1b-4476-be2d-ae2184629f2b.jpeg)
+
+
+***
+Schets 5 (onder) ->
+De schetsen hieronder zijn een paar idee schetsen. Hierbij is de visuele hiërarchie nog niet toegepast. De bovenste schets is een blok waar op elke kant informatie over  mezelf staat. Je kunt met je muis het blok laten draaien. Bij de middelste schets is ook de hiërarchie nog niet toepast. Het idee is dat je een cijfer kunt invullen om informatie te kunnen verkrijgen. De bovenste twee ideeën heb ik niet uitgekozen omdat ik op het moment nog niet de skills bezit om ze uit te werken.
+
 3![WhatsApp Image 2022-09-09 at 1 08 43 PM](https://user-images.githubusercontent.com/112861166/189345731-8253ec3c-5297-4697-b263-938d42734f64.jpeg)
+
+
+Schets 6 (onder) ->
+Bij deze schets is de visuele hiërarchie toegepast doordat je als eerst naar de foto van mij en mijn hond kijkt. Tussen de knoppen aan de onderkant zit meer witruimte zodat je snel nieuwsgierig wordt naar wat er achter de knoppen zit. Daarnaast wilde ik "verassingknop" in het rood neerzetten, zodat de gebruiker wordt uitgedaagd om erop te klikken.
+
+9![WhatsApp Image 2022-09-09 at 1 08 42 PM (1)](https://user-images.githubusercontent.com/112861166/189345726-bc8725db-1411-44ec-8dab-7d54430c7894.jpeg)
+
+Schets 7 (onder) ->
+Het idee was dat dit visitekaartje een rustige groene kleur zou krijgen. Mijn naam staat hierbij op het voorste blaadje zodat de gebruiker meteen weet over wie het gaat. Tussen de bladen zit wat witruimte zodat de gebruiker wordt uitgenodigd om de bladeren te bekijken.
+
+1![WhatsApp Image 2022-09-09 at 1 08 42 PM](https://user-images.githubusercontent.com/112861166/189345727-3ca82150-e573-4f29-b60c-326a276f019a.jpeg)
+
+Schets 8 (onder) ->
+Centraal staan de fotogalerij en informatie over mezelf. Bij deze schets heb ik geprobeerd mijn naam groter op een andere plek te zetten. Door de witruimte tussen de naam, tijd, knoppen en fotogalerij kijkt de gebruiker eerder naar de fotogalerij en knoppen.
+
+2![WhatsApp Image 2022-09-09 at 1 08 43 PM (1)](https://user-images.githubusercontent.com/112861166/189345729-63baafee-7df8-498a-839a-c22f3a6deeb1.jpeg)
+
+***
+Schets 9 (onder) ->
+
 4![WhatsApp Image 2022-09-09 at 1 08 44 PM (1)](https://user-images.githubusercontent.com/112861166/189345733-a6a8cf71-13de-4ff9-8d62-ae6db54b3a87.jpeg)
+
+Schets 9 (onder) ->
 5![WhatsApp Image 2022-09-09 at 1 08 44 PM](https://user-images.githubusercontent.com/112861166/189345734-a03770c2-3711-4a72-a394-abe3f94e91ff.jpeg)
+
 6![WhatsApp Image 2022-09-09 at 1 08 45 PM (1)](https://user-images.githubusercontent.com/112861166/189345735-73565e03-a3f5-46fe-b02c-f00e4a6f6f96.jpeg)
+
 7![WhatsApp Image 2022-09-09 at 1 08 45 PM](https://user-images.githubusercontent.com/112861166/189345736-0e5deaca-8b3b-41d2-86ee-e1e899bbc7a7.jpeg)
+
 8![WhatsApp Image 2022-09-09 at 1 08 46 PM](https://user-images.githubusercontent.com/112861166/189345737-9b4dc092-7cb6-4f59-8f82-a1559be2a46e.jpeg)
 
+
+***
 
