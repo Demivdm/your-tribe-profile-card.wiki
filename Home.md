@@ -5,10 +5,7 @@
 
 
 
-## Integreren:
-Tijdens het integreren van mijn visitekaartje heb ik de website geüpload via Github. Het heeft even geduurd voordat ik alles kon vinden in Github, er staat namelijk veel informatie. Maar inmiddels weet ik hoe ik mijn website kan uploaden.
-5 testen:
-Testen heb ik niet alleen na het integreren gedaan maar ook tussendoor. Af en toe heb ik mijn klasgenoten gevraagd om feedback over het uiterlijk van mijn visitekaartje. Daarnaast heb ik ook de functies laten testen. Het kaartje is helaas nog niet responsive en verspringt wanneer het scherm groter en kleiner wordt.
+
 ##  CSS BASICS - CSS SELECTORS
 
 ##  CSS BASICS - CSS PROPERIES
