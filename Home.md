@@ -1,12 +1,18 @@
-⚠️WORK IN PROGRESS⚠️
+Neem eens een kijkje door mijn wiki👀
 
-# Leertaak sprint 1
+* [Analyseren🔎](https://github.com/Demivdm/your-tribe-profile-card/wiki/Analyseren%F0%9F%94%8E)
+
+* [Ontwerpen✏](https://github.com/Demivdm/your-tribe-profile-card/wiki/Ontwerpen%E2%9C%8F)
+
+* [Bouwen🛠](https://github.com/Demivdm/your-tribe-profile-card/wiki/Bouwen%F0%9F%9B%A0)
+
+* [Integreren📥](https://github.com/Demivdm/your-tribe-profile-card/wiki/Integreren%F0%9F%93%A5)
+
+* [Testen🧩](https://github.com/Demivdm/your-tribe-profile-card/wiki/Testen%F0%9F%A7%A9)
+
+* [Deeltaak🐣](https://github.com/Demivdm/your-tribe-profile-card/wiki/Deeltaak-CSS-BASICS---CSS-PROPERTIES)
 
 
-
-
-
-##  CSS BASICS - CSS SELECTORS
 
 
 
