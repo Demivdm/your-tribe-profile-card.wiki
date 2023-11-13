@@ -13,6 +13,7 @@ Neem eens een kijkje door mijn wiki👀
 * [Deeltaak🐣](https://github.com/Demivdm/your-tribe-profile-card/wiki/Deeltaak-CSS-BASICS---CSS-PROPERTIES)
 
 Ik heb dit visitekaartje op een later moment verbeterd. Op de Readme staat de laatste versie. Hieronder een afbeelding van het originele kaartje.
+![image](https://user-images.githubusercontent.com/112861166/200786360-58b3625d-a4b1-475f-a9e8-febe59379ae1.png)
 
 
 
